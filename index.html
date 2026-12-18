@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1620">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="武理校园：照着武汉理工大学南湖、马房山、余家头三个校区搭的 3D 开放世界。进楼上课、考试科研、打球跑步、逛食堂超市、开车换装，还能看 720° 实景，和同学同房间联机。">
+<title>武理校园 · 武汉理工大学 3D 校园</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="武理校园 · 武汉理工大学 3D 校园">
+<meta property="og:description" content="南湖、马房山、余家头三个校区搬进一个 3D 世界：能进楼上课、能开车、能看 720° 实景，填同一个房间码还能和同学碰面。">
+<meta property="og:image" content="https://gaoqiming22-sketch.github.io/whut-campus/thumb_nanhu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="武理校园 · 武汉理工大学 3D 校园">
+<meta name="twitter:description" content="三个校区，一个 3D 世界，填同一个房间码就能和同学碰面。">
+<meta name="twitter:image" content="https://gaoqiming22-sketch.github.io/whut-campus/thumb_nanhu.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308110f'/%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23d9bd78'%3E%E6%AD%A6%3C/text%3E%3C/svg%3E">
+<script>
+(function () {
+  var m = location.search.match(/[?&]sharecode=([^&]+)/);
+  var sc = m ? decodeURIComponent(m[1]) : '';
+  window.__WHUT_SC = sc;
+  document.write('<link rel="stylesheet" href="main.css' + (sc ? '?sharecode=' + encodeURIComponent(sc) : '') + '">');
+})();
+</script>
+</head>
+<body>
+<div id="lobby" class="screen lobby">
+  <div class="lobby-bg" aria-hidden="true"></div>
+  <div class="lobby-grid" aria-hidden="true"></div>
+  <div class="lobby-content">
+    <aside class="lobby-intro">
+      <div class="brand-block">
+        <div class="brand-seal" aria-hidden="true">武</div>
+        <div class="brand-words">
+          <h1>武理校园</h1>
+          <p>武汉理工大学 · 3D 校园</p>
+        </div>
+      </div>
+      <p class="tagline" id="tagline">夕阳落在心至楼的屋顶上。<br>龙韵湖、博学广场，还有广场尽头的图书馆。</p>
+      <ul class="lobby-points">
+        <li>
+          <span class="lp-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9.5L12 5l8 4.5V20"/><path d="M9.5 20v-6h5v6"/><path d="M3 20h18"/></svg></span>
+          <div><b>每栋楼都进得去、上得去</b><span>每栋楼都有门和楼梯，2 到 5 层都能上；教室、实验室、宿舍里都有东西可玩。</span></div>
+        </li>
+        <li>
+          <span class="lp-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <div><b>上课考试，也能打球跑步</b><span>期末考、科研论文、竞赛有完整流程；篮球、乒乓、羽毛球、游泳、体测和校园跑都能玩。</span></div>
+        </li>
+        <li>
+          <span class="lp-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.6-3 2.7-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9" r="2.2"/><path d="M16 14.6c2.2.2 3.8 1.5 4.5 4.4"/></svg></span>
+          <div><b>和同学进同一个房间</b><span>填同一个 5 位房间码就能碰面，能聊天、做动作、比分同步；连不上会自动留在单机。</span></div>
+        </li>
+      </ul>
+    </aside>
+
+    <form id="start-form" class="lobby-card" novalidate aria-label="进入 3D 校园">
+      <section class="form-section">
+        <div class="section-head"><h2 class="section-title">从哪个校区进</h2><span class="section-note">进去后也能换</span></div>
+        <div class="campus-grid" id="campus-grid" role="group" aria-label="选择校区">
+          <button class="opt-card campus-card active" data-campus="nanhu" type="button" aria-pressed="true">
+            <span class="opt-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9.5L12 5l8 4.5V20"/><path d="M9.5 20v-6h5v6"/><path d="M3 20h18"/></svg></span>
+            <span class="opt-words"><span class="opt-name">南湖校区</span><span class="opt-desc">心至楼 · 龙韵湖 · 实景</span></span>
+          </button>
+          <button class="opt-card campus-card" data-campus="mafangshan" type="button" aria-pressed="false">
+            <span class="opt-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20.5V10h16v10.5"/><path d="M2 10h20L12 3 2 10z"/><path d="M8 20.5V14h3v6.5M13 14h3v6.5"/><path d="M2.5 20.5h19"/></svg></span>
+            <span class="opt-words"><span class="opt-name">马房山校区</span><span class="opt-desc">飞马广场 · 腾飞楼</span></span>
+          </button>
+          <button class="opt-card campus-card" data-campus="yujiatou" type="button" aria-pressed="false">
+            <span class="opt-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><path d="M12 7.2V21"/><path d="M8.2 10.5h7.6"/><path d="M4 14.5c1.6 3.8 4.6 5.5 8 5.5s6.4-1.7 8-5.5"/></svg></span>
+            <span class="opt-words"><span class="opt-name">余家头校区</span><span class="opt-desc">航海楼 · 苏式主楼</span></span>
+          </button>
+        </div>
+      </section>
+
+      <div class="field">
+        <label class="field-label" for="input-name">怎么称呼你</label>
+        <input id="input-name" type="text" maxlength="12" placeholder="留空就叫「同学 + 编号」" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="field room-field">
+        <label class="field-label" for="input-code">房间码 <span class="label-opt">选填，留空进校区公共房</span></label>
+        <input id="input-code" type="text" maxlength="5" placeholder="和同学约好就填同一个 5 位码" autocomplete="off" spellcheck="false" autocapitalize="characters" aria-describedby="room-hint lobby-error">
+        <div class="room-hint" id="room-hint">和同学填同一个房间码就能在游戏里碰面；进游戏后点「更多 → 房间」能复制邀请链接。</div>
+      </div>
+      <div id="lobby-error" class="lobby-error" role="alert" hidden></div>
+      <button id="btn-enter" class="btn primary" type="submit">进入 3D 校园 <span aria-hidden="true">→</span></button>
+
+      <div class="feat-groups" aria-label="里面能做什么">
+        <div class="feat-head">里面能做什么</div>
+        <div class="feat-row"><span class="feat-k">学习</span><span class="feat-tags"><span>进楼上课</span><span>期末考</span><span>科研论文</span><span>竞赛</span><span>图书馆</span></span></div>
+        <div class="feat-row"><span class="feat-k">运动</span><span class="feat-tags"><span>篮球</span><span>乒乓</span><span>羽毛球</span><span>游泳</span><span>体测</span><span>校园跑</span></span></div>
+        <div class="feat-row"><span class="feat-k">生活</span><span class="feat-tags"><span>食堂</span><span>超市</span><span>小吃街</span><span>换装</span><span>开车加油</span><span>好感约会</span></span></div>
+        <div class="feat-row"><span class="feat-k">实景</span><span class="feat-tags"><span>720° 全景</span><span>三校区真实点位</span></span></div>
+      </div>
+      <noscript><p class="lobby-error">需要开启 JavaScript 才能进入校园。</p></noscript>
+    </form>
+  </div>
+  <div class="lobby-footer" id="lobby-footer">厚德博学 · 追求卓越　|　当前：南湖校区　|　场景取自武汉理工大学南湖、马房山、余家头校区</div>
+</div>
+<script src="js/entry.js"></script>
+</body>
+</html>

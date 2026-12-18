@@ -21,7 +21,7 @@
   var m = location.search.match(/[?&]sharecode=([^&]+)/);
   var sc = m ? decodeURIComponent(m[1]) : '';
   window.__WHUT_SC = sc;
-  document.write('<link rel="stylesheet" href="main.css' + (sc ? '?sharecode=' + encodeURIComponent(sc) : '') + '">');
+  document.write('<link rel="stylesheet" href="https://gcore.jsdelivr.net/gh/gaoqiming22-sketch/whut-campus@main/main.css" onerror="this.onerror=null;this.href=\'main.css\'">');
 })();
 </script>
 </head>
@@ -98,6 +98,6 @@
   </div>
   <div class="lobby-footer" id="lobby-footer">厚德博学 · 追求卓越　|　当前：南湖校区　|　场景取自武汉理工大学南湖、马房山、余家头校区</div>
 </div>
-<script src="js/entry.js"></script>
+<script src="https://gcore.jsdelivr.net/gh/gaoqiming22-sketch/whut-campus@main/js/entry.js" onerror="this.onerror=null;this.src='js/entry.js'"></script>
 </body>
 </html>
